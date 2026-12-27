@@ -741,14 +741,159 @@
       </div>
     </section>
 
-    <section class="blessing" id="blessing">
-      <div class="container">
-        <div class="eyebrow">A LITTLE WISH FOR YOU</div>
-        <h2>今天，也要超吉栗！</h2>
-        <p>願你每一天都有好事發生，幸福與好運常伴左右。</p>
-        <a class="button" href="#home">帶著好運回首頁 ↑</a>
-      </div>
-    </section>
+
+<section class="blessing" id="blessing">
+  <div class="container lucky-container">
+
+    <div class="eyebrow">CHAOJILI GOOD LUCK</div>
+    <h2>栗子好運籤</h2>
+    <p>今天的你，會抽到什麼好運呢？</p>
+
+    <div class="lucky-card" id="lucky-card">
+      <div class="lucky-icon">🌰</div>
+      <div class="lucky-label">YOUR LUCKY MESSAGE</div>
+      <h3 id="lucky-title">準備好迎接好運了嗎？</h3>
+      <p id="lucky-message">
+        點擊下方按鈕，抽出你的專屬祝福！
+      </p>
+    </div>
+
+    <button class="lucky-button" id="lucky-button" type="button">
+      抽一張好運籤 ✨
+    </button>
+
+    <p class="lucky-hint">每一次抽籤，都是一份小小的祝福。</p>
+
+  </div>
+</section>
+
+<style>
+.lucky-container {
+  text-align: center;
+}
+
+.lucky-card {
+  max-width: 480px;
+  min-height: 230px;
+  margin: 30px auto;
+  padding: 30px 24px;
+  border: 2px dashed #e4c28b;
+  border-radius: 24px;
+  background: #fffaf1;
+  color: #68432f;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transition: transform .3s, opacity .3s;
+}
+
+.lucky-icon {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.lucky-label {
+  font-size: 11px;
+  letter-spacing: 3px;
+  color: #c49a55;
+  margin-bottom: 10px;
+}
+
+.lucky-card h3 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+
+.lucky-card p {
+  color: #8c7b6e;
+  font-size: 14px;
+  margin: 0;
+}
+
+.lucky-card.draw-animation {
+  transform: scale(.96);
+  opacity: .5;
+}
+
+.lucky-button {
+  border: none;
+  border-radius: 40px;
+  padding: 15px 35px;
+  background: #e4c28b;
+  color: #432b20;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.lucky-button:hover {
+  background: #fffdf9;
+  transform: translateY(-3px);
+}
+
+.lucky-hint {
+  margin-top: 18px;
+  font-size: 12px;
+  color: #eadbca;
+}
+</style>
+
+<script>
+(function () {
+  const fortunes = [
+    {
+      title: "財運旺旺栗 💰",
+      message: "努力付出都會有收穫，財運正慢慢靠近你！"
+    },
+    {
+      title: "桃花朵朵栗 💗",
+      message: "保持微笑，美好的相遇可能就在今天！"
+    },
+    {
+      title: "幸福滿滿栗 🍀",
+      message: "平凡的小事，也藏著滿滿的幸福。"
+    },
+    {
+      title: "夢想成真栗 ✨",
+      message: "勇敢踏出第一步，夢想會離你越來越近！"
+    },
+    {
+      title: "好事發生栗 🌟",
+      message: "今天可能會有意想不到的小驚喜！"
+    },
+    {
+      title: "能量滿滿栗 ☀️",
+      message: "帶著好心情出發，今天的你閃閃發光！"
+    }
+  ];
+
+  const button = document.getElementById("lucky-button");
+  const card = document.getElementById("lucky-card");
+  const title = document.getElementById("lucky-title");
+  const message = document.getElementById("lucky-message");
+
+  if (!button || !card || !title || !message) return;
+
+  button.addEventListener("click", function () {
+    card.classList.add("draw-animation");
+
+    setTimeout(function () {
+      const result = fortunes[
+        Math.floor(Math.random() * fortunes.length)
+      ];
+
+      title.textContent = result.title;
+      message.textContent = result.message;
+
+      card.classList.remove("draw-animation");
+      button.textContent = "再抽一次好運籤 ✨";
+    }, 250);
+  });
+})();
+</script>
+
   </main>
 
   <footer>
