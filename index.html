@@ -651,5 +651,24 @@
     <p>© 2026 CHAOJILI. All Rights Reserved.</p>
   </footer>
 
+let currentProduct = 0;
+
+function changeProduct(direction) {
+  const slides = document.querySelectorAll(".product-slide");
+
+  if (!slides.length) return;
+
+  slides[currentProduct].classList.remove("active");
+
+  currentProduct =
+    (currentProduct + direction + slides.length) % slides.length;
+
+  slides[currentProduct].classList.add("active");
+
+  document.getElementById("productCounter").textContent =
+    String(currentProduct + 1).padStart(2, "0") +
+    " / " +
+    String(slides.length).padStart(2, "0");
+
 </body>
 </html>
