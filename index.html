@@ -7,51 +7,6 @@
   <meta name="description" content="超吉栗糖炒栗子，讓一顆平凡的栗子，成為分享好運與祝福的幸福滋味。">
   <title>超吉栗 CHAOJILI｜好栗相伴，好運常來</title>
 
-/* 三種商品口味 */
-.product-list {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 25px;
-  max-width: 1000px;
-  margin: auto;
-}
-
-.product-item {
-  background: var(--white);
-  padding: 35px 25px;
-  border-radius: 20px;
-  text-align: center;
-  box-shadow: 0 8px 25px rgba(80,55,35,.07);
-  transition: .25s;
-}
-
-.product-item:hover {
-  transform: translateY(-5px);
-}
-
-.product-icon {
-  font-size: 48px;
-  margin-bottom: 15px;
-}
-
-.product-item h3 {
-  color: var(--brown-dark);
-  font-size: 21px;
-  margin-bottom: 12px;
-}
-
-.product-item p {
-  color: var(--muted);
-  font-size: 14px;
-  line-height: 1.8;
-}
-
-/* 手機版商品排列 */
-@media (max-width: 700px) {
-  .product-list {
-    grid-template-columns: 1fr;
-  }
-}
 
   <style>
     :root {
@@ -384,6 +339,51 @@
       font-size: 14px;
       margin-bottom: 20px;
     }
+/* 三種商品口味 */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.product-item {
+  background: var(--white);
+  padding: 35px 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(80,55,35,.07);
+  transition: .25s;
+}
+
+.product-item:hover {
+  transform: translateY(-5px);
+}
+
+.product-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.product-item h3 {
+  color: var(--brown-dark);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.product-item p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 手機版商品排列 */
+@media (max-width: 700px) {
+  .product-list {
+    grid-template-columns: 1fr;
+  }
+}
 
     /* 品牌特色 */
     .features {
@@ -628,38 +628,40 @@
       </div>
     </section>
 
-    <section class="product" id="product">
-      <div class="container">
-        <div class="section-heading">
-          <div class="eyebrow">OUR CHESTNUT</div>
-          <h2>栗子美味登場</h2>
-          <p>簡單的好滋味，分享剛剛好的幸福。</p>
-        </div>
 
+<section class="product" id="product">
+  <div class="container">
 
-<div class="product-list">
+    <div class="section-heading">
+      <div class="eyebrow">OUR CHESTNUT</div>
+      <h2>栗子美味登場</h2>
+      <p>簡單的好滋味，分享剛剛好的幸福。</p>
+    </div>
 
-  <div class="product-item">
-    <div class="product-icon">🌰</div>
-    <h3>經典原味</h3>
-    <p>品嚐栗子最純粹的香甜，感受傳統糖炒栗子的美好滋味。</p>
-  </div>
+    <div class="product-list">
 
-  <div class="product-item">
-    <div class="product-icon">🍯</div>
-    <h3>香甜焦糖</h3>
-    <p>結合焦糖的甜蜜風味，讓栗子增添不同的美味層次。</p>
-  </div>
-
-  <div class="product-item">
-    <div class="product-icon">✨</div>
-    <h3>微醺酒香</h3>
-    <p>以獨特酒香增添風味，帶來不一樣的栗子味覺體驗。</p>
-    
+      <div class="product-item">
+        <div class="product-icon">🌰</div>
+        <h3>經典原味</h3>
+        <p>品嚐栗子最純粹的香甜，感受傳統糖炒栗子的美好滋味。</p>
       </div>
-    </section>
 
-    <section class="features" id="features">
+      <div class="product-item">
+        <div class="product-icon">🍯</div>
+        <h3>香甜焦糖</h3>
+        <p>結合焦糖的甜蜜風味，讓栗子增添不同的美味層次。</p>
+      </div>
+
+      <div class="product-item">
+        <div class="product-icon">✨</div>
+        <h3>微醺酒香</h3>
+        <p>以獨特酒香增添風味，帶來不一樣的栗子味覺體驗。</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
       <div class="container">
         <div class="section-heading">
           <div class="eyebrow">WHY CHAOJILI</div>
