@@ -7,6 +7,52 @@
   <meta name="description" content="超吉栗糖炒栗子，讓一顆平凡的栗子，成為分享好運與祝福的幸福滋味。">
   <title>超吉栗 CHAOJILI｜好栗相伴，好運常來</title>
 
+/* 三種商品口味 */
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.product-item {
+  background: var(--white);
+  padding: 35px 25px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 8px 25px rgba(80,55,35,.07);
+  transition: .25s;
+}
+
+.product-item:hover {
+  transform: translateY(-5px);
+}
+
+.product-icon {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.product-item h3 {
+  color: var(--brown-dark);
+  font-size: 21px;
+  margin-bottom: 12px;
+}
+
+.product-item p {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+/* 手機版商品排列 */
+@media (max-width: 700px) {
+  .product-list {
+    grid-template-columns: 1fr;
+  }
+}
+
   <style>
     :root {
       --brown: #68432f;
@@ -230,6 +276,7 @@
       top: 25px;
       right: 0;
     }
+    
 
     .note-two {
       bottom: 25px;
@@ -515,7 +562,7 @@
   <header>
     <div class="container navbar">
 <a class="brand" href="#home">
- <img src="超吉栗萌趣品牌標誌.png" alt="超吉栗品牌LOGO">
+<img src="logo.png" alt="超吉栗品牌LOGO">
   <span>
     超吉栗
     <small>CHAOJILI</small>
@@ -589,19 +636,26 @@
           <p>簡單的好滋味，分享剛剛好的幸福。</p>
         </div>
 
-        <div class="product-card">
-          <div class="product-visual">🌰</div>
-          <div class="product-info">
-            <span class="tag">BRAND SIGNATURE</span>
-            <h3>經典糖炒栗子</h3>
-            <p>
-              香甜栗香，搭配暖心的分享心意。
-              不論是自己享用，還是與親友分享，
-              都能讓平凡日常多一點幸福滋味。
-            </p>
-            <a class="button" href="#blessing">一起分享好運</a>
-          </div>
-        </div>
+
+<div class="product-list">
+
+  <div class="product-item">
+    <div class="product-icon">🌰</div>
+    <h3>經典原味</h3>
+    <p>品嚐栗子最純粹的香甜，感受傳統糖炒栗子的美好滋味。</p>
+  </div>
+
+  <div class="product-item">
+    <div class="product-icon">🍯</div>
+    <h3>香甜焦糖</h3>
+    <p>結合焦糖的甜蜜風味，讓栗子增添不同的美味層次。</p>
+  </div>
+
+  <div class="product-item">
+    <div class="product-icon">✨</div>
+    <h3>微醺酒香</h3>
+    <p>以獨特酒香增添風味，帶來不一樣的栗子味覺體驗。</p>
+    
       </div>
     </section>
 
@@ -650,25 +704,6 @@
     好栗相伴，好運常來。
     <p>© 2026 CHAOJILI. All Rights Reserved.</p>
   </footer>
-
-let currentProduct = 0;
-
-function changeProduct(direction) {
-  const slides = document.querySelectorAll(".product-slide");
-
-  if (!slides.length) return;
-
-  slides[currentProduct].classList.remove("active");
-
-  currentProduct =
-    (currentProduct + direction + slides.length) % slides.length;
-
-  slides[currentProduct].classList.add("active");
-
-  document.getElementById("productCounter").textContent =
-    String(currentProduct + 1).padStart(2, "0") +
-    " / " +
-    String(slides.length).padStart(2, "0");
 
 </body>
 </html>
