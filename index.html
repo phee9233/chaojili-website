@@ -896,11 +896,122 @@
 
   </main>
 
-  <footer>
-    <strong>🌰 超吉栗 CHAOJILI</strong>
-    好栗相伴，好運常來。
+
+<footer class="site-footer">
+  <div class="footer-inner">
+
+    <!-- 品牌資訊 -->
+    <div class="footer-brand">
+      <strong>🌰 超吉栗 CHAOJILI</strong>
+      <p>好栗相伴，好運常來。</p>
+      <p>把好運裝進栗子裡，把祝福分享給每一個人。</p>
+    </div>
+
+    <!-- 聯絡方式 -->
+    <div class="footer-contact">
+      <h3>聯絡我們</h3>
+
+      <p>
+        電子信箱：
+        <a href="mailto:Lucky%20Chestnut@gmail.com">
+          Lucky Chestnut@gmail.com
+        </a>
+      </p>
+
+      <p>
+        Instagram：
+        <a href="https://www.instagram.com/Lucky%20Chestnut"
+           target="_blank" rel="noopener noreferrer">
+          超吉栗 Instagram
+        </a>
+      </p>
+
+      <p>
+        Facebook：
+        <a href="https://www.facebook.com/Lucky%20Chestnut"
+           target="_blank" rel="noopener noreferrer">
+          超吉栗 Facebook
+        </a>
+      </p>
+    </div>
+
+  </div>
+
+  <!-- 版權宣告 -->
+  <div class="footer-bottom">
     <p>© 2026 CHAOJILI. All Rights Reserved.</p>
-  </footer>
+    <p>本網站為超吉栗品牌設計展示作品。</p>
+  </div>
+</footer>
+
+<style>
+.site-footer {
+  background: #432b20;
+  color: #e8d9c9;
+  padding: 45px 20px 20px;
+}
+
+.footer-inner {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+  padding-bottom: 30px;
+}
+
+.footer-brand strong {
+  display: block;
+  color: white;
+  font-size: 23px;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+.footer-brand p,
+.footer-contact p {
+  font-size: 13px;
+  color: #c6b4a2;
+  margin: 7px 0;
+}
+
+.footer-contact h3 {
+  color: #e4c28b;
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.footer-contact a {
+  color: #fffdf9;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  transition: .2s;
+}
+
+.footer-contact a:hover {
+  color: #e4c28b;
+}
+
+.footer-bottom {
+  border-top: 1px solid #72543f;
+  padding-top: 18px;
+  text-align: center;
+  font-size: 11px;
+  color: #c6b4a2;
+}
+
+.footer-bottom p {
+  margin: 5px;
+}
+
+@media (max-width: 650px) {
+  .footer-inner {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+}
+</style>
+
 
 </body>
 </html>
